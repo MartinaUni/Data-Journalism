@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Donne e la Letteratura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+   
+    <style>
+        .img-grid-1 {
+            display: grid;
+            grid-template-columns: repeat(3, 170px);
+            grid-template-rows: repeat(3, 170px); 
+            gap: 10px; 
+            margin-left:25%;
+        }
+        .img-grid-1 img {
+            width: 170px; /* Larghezza fissa */
+            height: 170px; /* Altezza fissa */
+            object-fit: cover; 
+            display: block; 
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">La donna e il romanzo</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item ">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="pariopportunita.html">Pari opportunità </a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="lettFemm.html">Letteratura femminile</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="oggi.html">Uno sguardo all'oggi</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    <div class="container mt-4">
+        <div class="img-grid-1">
+            <!-- Le immagini verranno inserite qui da JavaScript -->
+        </div>
+    </div>
+    <div class="text-center my-4">
+        <button id="scrollButton" class="btn btn-secondary" style="margin-left:-7%;">Scopri di più</button>
+    </div>
+
+
+
+    <section  id="home-text">
+        <h4 class="section-heading">Quali sono i generi più frequenti? C'è una differenza tra quelli scritti da donne e quelli scritti da uomini?</h4>
+        <div class="container2">
+            <div class="container mt-5">
+                <div class="slider-container" id="gallery1">
+                    <img src="generi.png" class="slider-image active" alt="Image 1">
+                    <img src="differenzaGen.png" class="slider-image"  alt="Image 2">
+                    <div class="slider-nav left" onclick="prevImage('gallery1')">❮</div>
+                    <div class="slider-nav right" onclick="nextImage('gallery1')">❯</div>
+                </div>
+            </div>
+         
+          <p>
+            La prima immagine riporta i generi più frequenti del dataset preso in esame. <br>
+            La seconda immagine ci permette di fare uno zoom tra i genere più scritti dalle donne e quelli più scritti tra gli uomini.
+            Interessante osservare come per quanto riguarda gli uomini sono tante le opere etichettate come "literature" e "classics";
+            mentre sono sicuramente di meno per quanto riguarda le donne. 
+            Il secondo genere più frequente per queste è il romanzo; come riporta la stessa Virginia Wollf, per molti secoli il romanzo è stata l'unica forma accessibile alla donna.
+          </p>
+        </div>
+    </section>
+
+    <section  id="home-text">
+        <h4 class="section-heading">Quanto e quando si parla di donne?</h4>
+        <div class="container2">
+        <div class="container mt-5">
+            <div class="slider-container" id="gallery2">
+                <img src="parlaFM.png" class="slider-image" style="width:20%;"  alt="Image 2">
+                <img src="womenGenre.png" class="slider-image active" style="width:20%;"  alt="Image 1">
+                <img src="pubblicazioneW.png" class="slider-image " style="width:90%;"  alt="Image 3">
+                
+                <div class="slider-nav left" onclick="prevImage('gallery2')">❮</div>
+                <div class="slider-nav right" onclick="nextImage('gallery2')">❯</div>
+            </div>
+        </div>
+        <p>
+            Nel primo grafico si cerca di evidenziare come le opere che trattano storie di 
+            donne siano di numero estremamente inferiore rispetto agli altri generi. <br>
+            Nel secondo grafico si mette in evidenza come le opere appartenenti alla letteratura femminile
+            inizino a proliferare intorno a metà 1900; periodo durante il quale vengono chiesti maggiori diritti per le donne e quindi l'argomento inizia ad essere parte del dibattito pubblico. <br>
+            Il terzo grafico riporta come la maggior parte dei libri incentrati sulle donne siano stati scritti da donne. 
+           
+        </p>
+        </div>   
+    </section>
+
+    <section  id="home-text">
+        <h4 class="section-heading">Apprezzamento del genere</h4>
+        <div class="container2">
+        <div class="container mt-5">
+            <div class="slider-container" id="gallery3">
+                <img src="rating1.png" class="slider-image active" style="width:40%;"  alt="Image 1">
+                <img src="rating2.png" class="slider-image" style="width:80%;" alt="Image 2">
+                
+                
+                <div class="slider-nav left" onclick="prevImage('gallery3')">❮</div>
+                <div class="slider-nav right" onclick="nextImage('gallery3')">❯</div>
+            </div>
+        </div>
+        <p>
+           Il primo grafico riporta il rating dei libri appartententi alla letteratura che parla di donne. Si nota che la maggior parte di questi
+           siano all'interno del gruppo 3.5-4. Nel secondo grafico è possibile fare un paragone tra il rating dei 
+           libri appartenenti alla letteratura femminile e gli altri.  
+        </p>
+        </div>   
+    </section>
+
+
+    <footer class="bg-light text-center text-lg-start">
+        <div class="container p-4">
+          <p>© 2024 Sito realizzato per il corso di Data Journalism.</p>
+        </div>
+      </footer>
+     <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+.custom-img-size {
+      width: 150px;
+      height: auto;
+    }
+.no-padding {
+        padding: 0;
+        margin-left: 5em;
+      }
+.section-heading {
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 0.5em;
+    margin-bottom: 1.5em;
+}
+.content-section {
+    margin-bottom: 2em;
+    }
+.container2 {
+        display: flex;
+        align-items: flex-start; /* Allinea gli elementi all'inizio (in alto) */
+        margin:5%;
+    }
+#home-text h4{
+    margin-top:5%;
+    margin-left:5%;
+    margin-right:5%;
+}
+.container2 img {
+        margin-right: 20px; /* Aggiungi spazio tra l'immagine e il paragrafo */
+        margin-left:5%;
+    }
+    
+.container2 p {
+        text-align:center;
+        
+        margin-top:10%;
+        max-width: 30%; /* Limita la larghezza del paragrafo per evitare che prenda troppo spazio */
+    }
+.container8{
+    
+        align-items: flex-start; /* Allinea gli elementi all'inizio (in alto) */
+        margin:5%;
+}
+.container8 p {
+        
+        margin-top:10%;
+        max-width: 30%; /* Limita la larghezza del paragrafo per evitare che prenda troppo spazio */
+    }
+.container7 p {
+        margin-left:10%;
+        max-width: 30%; /* Limita la larghezza del paragrafo per evitare che prenda troppo spazio */
+    }   
+.slider-container {
+        position: relative;
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        overflow: hidden;
+    }
+.slider-image {
+        width: 100%;
+        display: none;
+    }
+.slider-image.active {
+        display: block;
+    }
+.slider-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        padding: 10px;
+        cursor: pointer;
+    }
+.slider-nav.left {
+        left: 10px;
+    }
+.slider-nav.right {
+        right: 10px;
+    }
+
+
+
+    .timeline {
+        position: relative;
+        padding: 20px 0;
+        list-style: none;
+    }
+    
+    .timeline::after {
+        content: '';
+        position: absolute;
+        width: 2px;
+        background-color: #e9ecef;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -1px;
+    }
+    
+    .timeline-item {
+        margin: 10px 0; /* Riduci il margine per rendere la timeline più compatta */
+        padding: 10px 20px; /* Riduci il padding per rendere la timeline più compatta */
+        position: relative;
+        width: 50%;
+    }
+    
+    .timeline-item::after {
+        content: '';
+        display: table;
+        clear: both;
+    }
+    
+    .timeline-item:nth-of-type(even) {
+        left: 50%;
+        text-align: left;
+    }
+    
+    .timeline-item:nth-of-type(odd) {
+        left: 0;
+        text-align: right;
+    }
+    
+    .timeline-year {
+        font-size: 0.8em; /* Riduci la dimensione del testo dell'anno */
+        font-weight: bold;
+    }
+    
+    .timeline-content {
+        padding: 35px; /* Riduci il padding per rendere la timeline più compatta */
+        background: #f8f9fa;
+        position: relative;
+        border-radius: 6px;
+        font-size: 0.6em; /* Riduci la dimensione del testo del contenuto */
+    }
+    
+    .timeline-content h4 {
+        margin-top: 0;
+    }
+    .timeline-content p{
+       font-size:1.5em;
+    }
+    .timeline-item:nth-of-type(even) .timeline-content {
+        transform: translateX(-100%);
+    }
+    
+    .timeline-item:nth-of-type(odd) .timeline-content {
+        transform: translateX(100%);
+    }
+    
+    .timeline-content.active {
+        background-color: #d4edda;
+    }
+    .button-like {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #007BFF;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    .button-like:hover {
+        background-color: #0056b3;
+    }
+    .img-grid-2 {
+        display: grid;
+        grid-template-columns: repeat(3, 150px); /* Tre colonne di larghezza 150px */
+        grid-template-rows: repeat(3, 150px); /* Tre righe di altezza 150px */
+        gap: 10px; /* Spaziatura tra le immagini */
+        margin-left:25%;
+    }
+    .img-grid-2 img {
+        width: 150px; /* Larghezza fissa */
+        height: 150px; /* Altezza fissa */
+        object-fit: cover; /* Assicura che l'immagine copra l'intera area senza distorsioni */
+        display: block; /* Rimuove eventuali spazi sotto le immagini */
+    }   
